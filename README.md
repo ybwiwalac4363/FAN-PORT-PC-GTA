@@ -22,7 +22,6 @@ Picture a drive along the waterfront. You pull over, step out of the car, and sw
 
 **Target platform**　Windows 10 and 11, 64-bit
 
-No verified build is linked here. Hardware requirements and playable story missions have yet to be confirmed.
 
 > [!Installer]
 > **installer**  
