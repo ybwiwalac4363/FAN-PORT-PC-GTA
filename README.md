@@ -1,4 +1,4 @@
-![A turquoise coupe on the Vice City waterfront at sunset](assets/vice-city.png)
+![A turquoise coupe on the Vice City waterfront at sunset](vice-city.png)
 
 <div align="center">
 
